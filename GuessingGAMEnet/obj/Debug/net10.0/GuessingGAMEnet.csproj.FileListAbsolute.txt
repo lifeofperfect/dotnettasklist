@@ -1,0 +1,14 @@
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/bin/Debug/net10.0/GuessingGAMEnet
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/bin/Debug/net10.0/GuessingGAMEnet.deps.json
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/bin/Debug/net10.0/GuessingGAMEnet.runtimeconfig.json
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/bin/Debug/net10.0/GuessingGAMEnet.dll
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/bin/Debug/net10.0/GuessingGAMEnet.pdb
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/obj/Debug/net10.0/GuessingGAMEnet.GeneratedMSBuildEditorConfig.editorconfig
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/obj/Debug/net10.0/GuessingGAMEnet.AssemblyInfoInputs.cache
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/obj/Debug/net10.0/GuessingGAMEnet.AssemblyInfo.cs
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/obj/Debug/net10.0/GuessingGAMEnet.csproj.CoreCompileInputs.cache
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/obj/Debug/net10.0/GuessingGAMEnet.dll
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/obj/Debug/net10.0/refint/GuessingGAMEnet.dll
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/obj/Debug/net10.0/GuessingGAMEnet.pdb
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/obj/Debug/net10.0/GuessingGAMEnet.genruntimeconfig.cache
+/Users/atom/Documents/2026/ject/project/GuessingGAMEnet/GuessingGAMEnet/obj/Debug/net10.0/ref/GuessingGAMEnet.dll
